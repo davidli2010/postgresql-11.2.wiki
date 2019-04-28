@@ -26,7 +26,7 @@ Build DEBUG：
 ```bash
 cd postgresql-11.2
 chmod +x ./configure
-CFLAGS=-O0 ./configure --with-libedit-preferred --enable-debug --enable-cassert --prefix=</path/to/install>
+./configure --with-libedit-preferred --enable-debug --enable-cassert --enable-depend --prefix=</path/to/install> CFLAGS=-O0
 make install -j 4
 ```
 
