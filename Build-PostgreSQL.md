@@ -1,5 +1,3 @@
-# Build PostgreSQL
-
 ## Build on Ubuntu 18.04
 
 Reference：[Installation from Source Code](https://www.postgresql.org/docs/11/installation.html)
